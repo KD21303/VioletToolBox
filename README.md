@@ -1,6 +1,3 @@
-Here is a clean, natural English translation of the README.md, formatted to be ready for direct use in your GitHub repository (docs/README.en.md):
-**语言 / Languages:** [简体中文](../README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [हिन्दी](README.hi.md) · [Tiếng Việt](README.vi.md) · [한국어](README.ko.md)
-
 # VioletToolBox
 
 <img src="../VioletToolBox/logo2.ico" width="112" alt="VioletToolBox Logo">
